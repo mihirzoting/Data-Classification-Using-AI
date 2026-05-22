@@ -112,25 +112,25 @@ KNN is a supervised learning classification algorithm that classifies data point
 
 ## Dataset Preview
 
-<img src="assets/output_5_rows.png" width="800">
+<img src="assests/output_5_rows.png" width="800">
 
 ---
 
 ## Dataset Information & Description
 
-<img src="assets/output_discription_and_info.png" width="800">
+<img src="assests/output_discription_and_info.png" width="800">
 
 ---
 
 ## Missing Values Check
 
-<img src="assets/output_missing_values.png" width="400">
+<img src="assests/output_missing_values.png" width="400">
 
 ---
 
 ## Model Accuracy & Classification Report
 
-<img src="assets/output.png" width="800">
+<img src="assests/output.png" width="800">
 
 ---
 
